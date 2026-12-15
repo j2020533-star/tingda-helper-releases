@@ -22,20 +22,37 @@
   <!-- Google Search Console 驗證：請將 Google 提供的 <meta name="google-site-verification" content="……"> 貼在這一行下方 -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%231F4E4A'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='36' font-family='Noto Serif CJK TC,PingFang TC,serif' fill='%23F6F1E8'%3E聽%3C/text%3E%3C/svg%3E">
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "聽打小幫手",
-    "alternateName": "Tingda Helper",
-    "applicationCategory": "MultimediaApplication",
-    "operatingSystem": "Windows, macOS",
-    "inLanguage": ["zh-Hant", "en", "zh-Hans", "ja", "ko", "vi", "id"],
-    "description": "台灣客語離線聽打與字幕打軸工具，可在波形上拉字幕、邊聽邊打文稿，並匯出 SRT 或 TXT。",
-    "url": "https://j2020533-star.github.io/tingda-helper-releases/",
-    "downloadUrl": "https://github.com/j2020533-star/tingda-helper-releases/releases/latest",
-    "softwareVersion": "5.7.0",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "TWD" }
-  }
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "聽打小幫手",
+  "alternateName": "Tingda Helper",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows, macOS",
+  "inLanguage": [
+    "zh-Hant",
+    "en",
+    "zh-Hans",
+    "ja",
+    "ko",
+    "vi",
+    "id"
+  ],
+  "description": "台灣客語離線聽打與字幕打軸工具，可在波形上拉字幕、邊聽邊打文稿，並匯出 SRT 或 TXT。",
+  "url": "https://j2020533-star.github.io/tingda-helper-releases/",
+  "downloadUrl": "https://github.com/j2020533-star/tingda-helper-releases/releases/latest",
+  "softwareVersion": "5.7.0",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "TWD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Tim Tu"
+  },
+  "license": "https://polyformproject.org/licenses/noncommercial/1.0.0/"
+}
   </script>
   <style>
     :root {
@@ -325,7 +342,7 @@
 
     <section>
       <h2>授權與使用限制</h2>
-      <p>聽打小幫手免費提供，但不得做商業用途。程式中使用的 AI 模型，其使用方式請參考各模型的授權條款：</p>
+      <p>聽打小幫手免費提供，但不得做商業用途。本程式採用 <a href="https://github.com/j2020533-star/tingda-helper-releases/blob/main/LICENSE">PolyForm Noncommercial License 1.0.0</a>（<a href="https://github.com/j2020533-star/tingda-helper-releases/blob/main/LICENSE">授權全文</a>）。程式中使用的 AI 模型，其使用方式請參考各模型的授權條款：</p>
       <ul>
         <li>Taiwan-Tongues-ASR-CE-v1.0 採用 <a href="https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/blob/main/LICENSE">TRAIL – TWM Responsible AI License</a>（<a href="https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0">模型頁</a>）。</li>
         <li>whisper.cpp 與 OpenAI Whisper 模型採用 MIT 授權，詳見 <a href="https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE">whisper.cpp LICENSE</a> 與 <a href="https://github.com/openai/whisper/blob/main/LICENSE">OpenAI Whisper LICENSE</a>。</li>
@@ -352,6 +369,7 @@
       <p>官方網頁：<a href="https://j2020533-star.github.io/tingda-helper-releases/">j2020533-star.github.io/tingda-helper-releases</a></p>
       <p>安裝檔發布於 <a href="https://github.com/j2020533-star/tingda-helper-releases">GitHub Releases</a>。這個倉庫只放安裝檔與說明，不含原始碼。</p>
       <p>使用問題回報：<a href="mailto:j2020533@gmail.com">j2020533@gmail.com</a></p>
+      <p>© 2026 Tim Tu</p>
     </div>
   </footer>
 </body>

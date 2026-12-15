@@ -62,6 +62,8 @@ xattr -cr /Applications/聽打小幫手.app
 
 聽打小幫手免費提供，但不得做商業用途。
 
+本程式採用 [PolyForm Noncommercial License 1.0.0](LICENSE)（[授權全文](https://github.com/j2020533-star/tingda-helper-releases/blob/main/LICENSE)）。
+
 程式中使用的 AI 模型，其使用方式請參考各模型的授權條款：
 
 - Taiwan-Tongues-ASR-CE-v1.0 採用 [TRAIL – TWM Responsible AI License](https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0/blob/main/LICENSE)（[模型頁](https://huggingface.co/adi-gov-tw/Taiwan-Tongues-ASR-CE-v1.0)）。
