@@ -15,3 +15,7 @@
 - 每輪結束前更新 `HANDOVER.md`（需要時連 `CLAUDE.md`、`AGENTS.md` 一起），再 push。
 - 不把密碼、金鑰、token 明文寫進 repo 或設定檔。
 - commit 作者用 `j2020533-star <327533058+j2020533-star@users.noreply.github.com>`，不加 `Co-Authored-By`。
+
+## 目前狀態
+
+- 2026-12-23：最新正式版為 V5.8.0（Release `v5.8.0`），細節見 `HANDOVER.md`。

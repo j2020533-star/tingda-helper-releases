@@ -8,15 +8,17 @@
 
 ## 目前版本與最後更新
 
-- 最新正式版：**V5.7.1**，Release `v5.7.1`，2026-12-21 09:03（台北時間）發佈，為 Latest。
-  - https://github.com/j2020533-star/tingda-helper-releases/releases/tag/v5.7.1
-  - 安裝檔來自志豪 Google 雲端硬碟（j2020533）「聽打小幫手 V5.7.1 安裝檔」資料夾，SHA-256 與該資料夾 `SHA256SUMS.txt` 一致：
-    - `TingdaHelper-5.7.1-win-x64-portable.exe` 104,407,864 bytes `fdf3079c3885aadabb23c28632a537b4892c6c0bd92e1f72be95eaf4c912b42a`
-    - `TingdaHelper-5.7.1-mac-arm64.tar.xz` 78,124,344 bytes `3ef050a6d8a0411db850274e59f8b476eca012127ccb82d021ce3d449281e12d`
-    - `TingdaHelper-5.7.1-mac-x64.tar.xz` 88,952,908 bytes `856a9265dc1ea6559ecf85f3fbca8db9d5b84ca32d0ba7a5cdd66d9a159b0be3`
-  - Release 說明直接用該資料夾的 `V5.7.1-release-notes.md`。
-- `README.md`、`docs/index.html`（`softwareVersion` 與「目前最新版本」連結）、`docs/sitemap.xml`（lastmod）已改為 V5.7.1。
-- 上一版：V5.7.0（2026-11-19）。
+- 最新正式版：**V5.8.0**，Release `v5.8.0`，2026-12-23 00:05（台北時間）發佈，為 Latest。
+  - https://github.com/j2020533-star/tingda-helper-releases/releases/tag/v5.8.0
+  - tag 一定寫三段 `v5.8.0`，不能寫 `v5.8`：V5.7.0 的 `updater.js` 只認得三段版號。
+  - 安裝檔是 Muse 從 `perf/one-hour-script` `2142982`（內容同 main `3ddfd69`）打包，放在志豪 Google 雲端硬碟（j2020533）「聽打小幫手」資料夾；SHA-256 與 Notion 上 Muse 記的值一致，已改成慣例檔名上傳：
+    - `TingdaHelper-5.8.0-win-x64-portable.exe` 104,448,470 bytes `15afd26c3d0024e181331314a65cac23b041787e7be230aad92210ee8ad04df2`
+    - `TingdaHelper-5.8.0-mac-arm64.tar.xz` 78,130,272 bytes `caf99e053b1a89061660d4b3c21d079aafcb375d02bf88ddca2106fbf1cc78ed`
+    - `TingdaHelper-5.8.0-mac-x64.tar.xz` 88,936,252 bytes `f0bcf53003d906b4a9f3194d7327add55418cf672d54c2771b0dc457fba70898`
+  - Release 說明依 V5.7.1 格式，內容取自原始碼 repo `CHANGELOG.md` 的 V5.8.0 段；Mac 小提醒改成與 README、Drive 的「使用說明.txt」相同的系統設定「仍要打開」步驟，`xattr -cr` 留作備援。
+- `README.md`、`docs/index.html`（`softwareVersion` 與「目前最新版本」連結）、`docs/sitemap.xml`（lastmod 2026-12-23）已改為 V5.8.0。
+- 上一版：V5.7.1（2026-12-21）。
+- 不要用的檔案：Drive 上的 `聽打小幫手-5.7.1-b51012d-*` 是測試檔（版號 5.7.1 但內容不同），不能拿去發 Release。
 
 ## 分支地圖
 
@@ -47,8 +49,9 @@ Release 的 tag `vX.Y.Z` 打在 `main` 上。
 
 ## 已驗證／未驗證
 
+- 已驗證（2026-12-23）：三個 V5.8.0 檔 SHA-256 與 Notion 上 Muse 的值相符；Mac 兩個 tar.xz 可完整解開，Info.plist 版本 5.8.0，app.asar 內 package.json 為 5.8.0，`index.html`、`main.js`、`asr-main.js`、`asr-text.js`、`updater.js`、`preload.js`、`locales.js` 與原始碼 main `3ddfd69` 逐 byte 相同；Windows exe 的 FileVersion／ProductVersion 為 5.8.0；`releases/latest` 與三個 `releases/latest/download/...` 都導向 `v5.8.0`，HTTP 200，大小與 SHA-256 相同。
 - 已驗證（2026-12-21）：三個 V5.7.1 檔 SHA-256 與 Drive 的 `SHA256SUMS.txt` 相符；Mac 兩個 tar.xz 可完整解開，Info.plist 版本 5.7.1；Windows exe 的 FileVersion／ProductVersion 為 5.7.1；`releases/latest/download/...` 三個連結 HTTP 200、大小與 SHA-256 相同。
-- 未驗證：V5.7.1 還沒在 Windows 與 Mac 實機上逐項測試（release notes 也這樣寫）。
+- 未驗證：V5.8.0 還沒在 Windows 與 Mac 實機上逐項測試（release notes 也這樣寫）；Muse 建議先在 8 GB MacBook 試一小時稿，並把起始時間碼 01:00:00:00 的 SRT 匯入 Final Cut Pro。
 
 ## 已知風險與注意事項
 
@@ -58,13 +61,14 @@ Release 的 tag `vX.Y.Z` 打在 `main` 上。
 
 ## 待使用者決定的事
 
-- 原始碼 repo `j2020533-star/tingda-helper` 是否補 annotated tag `v5.7.1`（該 repo HANDOVER 建議打在 `0ffa390`）。本輪沒有動原始碼 repo。
+- 原始碼 repo `j2020533-star/tingda-helper` 是否補 annotated tag `v5.7.1`（該 repo HANDOVER 建議打在 `0ffa390`）與 `v5.8.0`（main `3ddfd69`）。本輪沒有動原始碼 repo。
 
 ## 建議的下一步
 
-1. 志豪在 Windows／Mac 實機試 V5.7.1。
-2. 原始碼 repo 補 `v5.7.1` tag（需志豪同意）。
+1. 志豪在 Windows／Mac 實機試 V5.8.0。
+2. 原始碼 repo 補 `v5.7.1`、`v5.8.0` tag（需志豪同意）。
 
 ## 變更紀錄
 
 - 2026-12-21 ｜ Grok Bot ｜ 發佈 V5.7.1 Release（三個安裝檔），README 與 docs 下載頁改為 V5.7.1，新增本交接說明與 `CLAUDE.md`、`AGENTS.md`。
+- 2026-12-23 ｜ Grok Bot ｜ 依 Notion 交辦發佈 V5.8.0 Release（三個安裝檔），README、docs 下載頁與 sitemap 改為 V5.8.0，更新本交接說明。

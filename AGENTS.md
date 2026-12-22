@@ -14,3 +14,7 @@
 - 建立新 Release 或上傳安裝檔前，先問志豪；檔名照 `HANDOVER.md` 的慣例帶版本號。
 - 每輪結束前更新 `HANDOVER.md`，再 push。
 - 不把密碼、金鑰、token 明文寫進 repo 或設定檔。
+
+## 目前狀態
+
+- 2026-12-23：最新正式版為 V5.8.0（Release `v5.8.0`），細節見 `HANDOVER.md`。
